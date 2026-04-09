@@ -80,7 +80,7 @@ to enable:
 
 ## Author
 
-# Yejun Jung
-# Pusan National University, VIPLab
+### Yejun Jung
+### Pusan National University, VIPLab
 	•	Email: yejun2@pusan.ac.kr
 	•	GitHub: https://github.com/yejun2
