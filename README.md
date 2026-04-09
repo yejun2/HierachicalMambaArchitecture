@@ -82,5 +82,4 @@ to enable:
 
 ### Yejun Jung
 ### Pusan National University, VIPLab
-	•	Email: yejun2@pusan.ac.kr
-	•	GitHub: https://github.com/yejun2
+Email: yejun2@pusan.ac.kr
