@@ -1,10 +1,10 @@
 # Hierarchical Mamba Diffusion
 
-A hierarchical Mamba-based diffusion architecture for efficient multi-scale representation learning.
+A hierarchical Mamba-based diffusion architecture for enhanced performance
 
 ---
 
-## 🔍 Overview
+## Overview
 
 This project proposes a hierarchical Mamba-based diffusion backbone  
 to address structural limitations of conventional diffusion models.
@@ -14,7 +14,7 @@ mitigating exposure timing bias arising from sequential scanning in Mamba.
 
 ---
 
-## 🚨 Motivation
+## Motivation
 
 Existing diffusion backbones (e.g., U-Net, DiT) suffer from:
 
@@ -28,7 +28,7 @@ Additionally, Mamba-based models introduce:
 
 ---
 
-## 💡 Key Idea
+## Key Idea
 
 We propose:
 
@@ -44,7 +44,7 @@ to enable:
 
 ---
 
-## 🧠 Method
+## Method
 
 ### 1. Hierarchical Structure
 - Multi-stage latent representation (e.g., 128×128 → 1×1)
@@ -60,7 +60,7 @@ to enable:
 
 ---
 
-## 🧪 Experiments
+## Experiments
 
 - **Datasets**: CelebA, FFHQ  
 - **Metric**: FID  
@@ -73,9 +73,9 @@ to enable:
 
 ---
 
-## 📊 Results
+##  Results
 
-### Qualitative Results
+### Qualitative Results : Not available now
 
 
 ## Author
